@@ -9,6 +9,21 @@ From the next release onward, this changelog is maintained automatically by
 [release-please](https://github.com/googleapis/release-please) from
 conventional-commit messages on `main`.
 
+## [1.13.2](https://github.com/cacack/waterforge/compare/v1.13.1...v1.13.2) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** bump @lucide/svelte from 1.66.0 to 1.73.0 ([7512005](https://github.com/cacack/waterforge/commit/7512005d6b8aff0b31118ef621ecda3ba1d47cc4))
+* **deps:** bump @lucide/svelte from 1.73.0 to 1.84.0 ([b886098](https://github.com/cacack/waterforge/commit/b886098d9903b681f9ed6c20c7f1d461c6a44f4f))
+* **deps:** bump bits-ui from 2.20.6 to 2.22.0 ([b9165c7](https://github.com/cacack/waterforge/commit/b9165c7152805ced0b964d30a7ca60861aae1c24))
+* **deps:** bump glob from 14.0.4 to 14.0.7 ([9dbe80c](https://github.com/cacack/waterforge/commit/9dbe80c3aec2a8fec270fd86b678243d7703f588))
+* **deps:** bump semver from 6.3.1 to 6.3.2 ([0fbf34c](https://github.com/cacack/waterforge/commit/0fbf34c0e806c499a5fc22f80208605ae78c56a6))
+* **deps:** bump svelte from 5.57.2 to 5.59.1 ([e35b5db](https://github.com/cacack/waterforge/commit/e35b5db2d8b3af8effd9b7768b516c6675b3cf02))
+* **deps:** bump tailwind-merge from 3.7.0 to 3.7.3 ([2f28b94](https://github.com/cacack/waterforge/commit/2f28b9470a9c8d8b6a6911b43ea3345c0934461e))
+* **deps:** bump terser from 5.48.0 to 5.51.4 ([66aec1a](https://github.com/cacack/waterforge/commit/66aec1a23d59f524141e951de71b4f6cf39d74aa))
+* **deps:** bump vite from 8.3.6 to 8.4.4 ([b33fec1](https://github.com/cacack/waterforge/commit/b33fec1985a55bdedc7b5c022d46468756042d3a))
+
 ## [1.13.1](https://github.com/cacack/waterforge/compare/v1.13.0...v1.13.1) (2026-11-12)
 
 
