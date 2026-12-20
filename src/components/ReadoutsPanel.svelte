@@ -128,11 +128,11 @@
               Published{tds.published.provenance.verified
                 ? ''
                 : ' (unverified)'}
-              <span class="whitespace-nowrap"
-                ><span class="font-mono tabular-nums"
-                  >{Math.round(tds.published.value)}</span
-                > mg/L</span
-              >
+              <span class="whitespace-nowrap">
+                <span class="font-mono tabular-nums">
+                  {Math.round(tds.published.value)}
+                </span> mg/L
+              </span>
             </dd>
           {/if}
         </div>
@@ -153,11 +153,9 @@
         {#each result.warnings as w (w.mineral)}
           <Alert variant="destructive" class="py-2">
             <AlertTriangle class="size-4" />
-            <AlertTitle class="text-xs font-semibold capitalize"
-              >{w.mineral} supersaturation (SI {w.saturationIndex.toFixed(
-                2,
-              )})</AlertTitle
-            >
+            <AlertTitle class="text-xs font-semibold capitalize">
+              {w.mineral} supersaturation (SI {w.saturationIndex.toFixed(2)})
+            </AlertTitle>
             <AlertDescription class="text-xs">{w.message}</AlertDescription>
           </Alert>
         {/each}

@@ -72,8 +72,8 @@
                 rel="noopener noreferrer"
                 class="text-foreground underline underline-offset-2"
               >
-                Request it on GitHub</a
-              >.
+                Request it on GitHub
+              </a>.
             </p>
           </Command.Empty>
           <Command.Group>
@@ -147,9 +147,9 @@
       <div class="flex items-center gap-1.5">
         {#if app.target.provenance.verified}
           <CheckCircle2Icon class="size-3.5 shrink-0 text-green-500" />
-          <span class="font-medium text-green-600 dark:text-green-400"
-            >Verified</span
-          >
+          <span class="font-medium text-green-600 dark:text-green-400">
+            Verified
+          </span>
         {:else}
           <CircleIcon class="size-3.5 shrink-0 text-muted-foreground" />
           <span class="text-muted-foreground">Unverified</span>

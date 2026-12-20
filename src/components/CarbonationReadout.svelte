@@ -57,9 +57,9 @@
     <p class="mb-2 text-xs text-muted-foreground">Carbonation</p>
     <div class="mb-3 flex flex-wrap items-end gap-3">
       <div class="flex min-w-0 flex-1 flex-col gap-1.5">
-        <Label for="recipe-carbonation-temp" class="text-xs"
-          >Carbonating temperature</Label
-        >
+        <Label for="recipe-carbonation-temp" class="text-xs">
+          Carbonating temperature
+        </Label>
         <Input
           id="recipe-carbonation-temp"
           type="number"
@@ -99,21 +99,22 @@
     {#if tempValid}
       <div class="rounded-md bg-muted/50 px-3 py-2.5 text-sm">
         Carbonate to
-        <span class="font-mono font-semibold"
-          >{readout.gPerL.toFixed(1)} g/L</span
-        >
+        <span class="font-mono font-semibold">
+          {readout.gPerL.toFixed(1)} g/L
+        </span>
         (≈ {readout.volumes.toFixed(2)} volumes) →
-        <span class="font-mono font-semibold">{readout.psi.toFixed(1)} psi</span
-        >
+        <span class="font-mono font-semibold">
+          {readout.psi.toFixed(1)} psi
+        </span>
         at {app.carbonation.temp} °{app.carbonation.tempUnit}
         <!-- Match the rounded display: anything under 0.05 shows as "0.0 psi",
              so treat it as "no added pressure" rather than testing === 0
              (regulatorPsi can clamp to a hair above 0 for floating-point
              reasons near the atmospheric-solubility boundary). -->
         {#if readout.psi < 0.05}
-          <span class="block text-xs text-muted-foreground"
-            >This carbonation needs no added pressure at this temperature.</span
-          >
+          <span class="block text-xs text-muted-foreground">
+            This carbonation needs no added pressure at this temperature.
+          </span>
         {/if}
       </div>
       <!-- Provenance for the carbonation figure, mirroring the target
@@ -124,14 +125,14 @@
         <div class="flex items-center gap-1.5">
           {#if readout.provenance.verified}
             <CheckCircle2Icon class="size-3.5 shrink-0 text-green-500" />
-            <span class="font-medium text-green-600 dark:text-green-400"
-              >Verified carbonation figure</span
-            >
+            <span class="font-medium text-green-600 dark:text-green-400">
+              Verified carbonation figure
+            </span>
           {:else}
             <CircleIcon class="size-3.5 shrink-0 text-muted-foreground" />
-            <span class="text-muted-foreground"
-              >Estimated carbonation figure</span
-            >
+            <span class="text-muted-foreground">
+              Estimated carbonation figure
+            </span>
           {/if}
         </div>
         <p class="leading-snug text-muted-foreground">
