@@ -182,11 +182,11 @@
     <!-- Alkalinity unit hint — makes the active conversion unmistakable -->
     <p class="mt-2 text-xs text-muted-foreground">
       {#if alkUnit === 'caco3'}
-        <span class="text-amber-600 dark:text-amber-400"
-          >Alkalinity entered as CaCO₃ — converted to HCO₃ (×{(
+        <span class="text-amber-600 dark:text-amber-400">
+          Alkalinity entered as CaCO₃ — converted to HCO₃ (×{(
             61.017 / 50.0435
-          ).toFixed(4)}) before solving.</span
-        >
+          ).toFixed(4)}) before solving.
+        </span>
       {:else}
         Alkalinity entered as HCO₃ (native engine units — matches most lab
         reports).

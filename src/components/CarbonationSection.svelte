@@ -105,9 +105,9 @@
     </p>
     <div class="flex flex-wrap items-end gap-3">
       <div class="flex min-w-0 flex-1 flex-col gap-1.5">
-        <Label for="carbonation-target" class="text-xs"
-          >Target carbonation</Label
-        >
+        <Label for="carbonation-target" class="text-xs">
+          Target carbonation
+        </Label>
         <Input
           id="carbonation-target"
           type="number"
@@ -146,8 +146,9 @@
 
     <div class="flex flex-wrap items-end gap-3">
       <div class="flex min-w-0 flex-1 flex-col gap-1.5">
-        <Label for="carbonation-temp" class="text-xs">Serving temperature</Label
-        >
+        <Label for="carbonation-temp" class="text-xs">
+          Serving temperature
+        </Label>
         <Input
           id="carbonation-temp"
           type="number"
@@ -189,14 +190,14 @@
         Set your regulator to
         <span class="font-mono font-semibold">{psi.toFixed(1)} psi</span>
         {#if psi === 0}
-          <span class="text-muted-foreground"
-            >— this carbonation needs no added pressure at this temperature.</span
-          >
+          <span class="text-muted-foreground">
+            — this carbonation needs no added pressure at this temperature.
+          </span>
         {/if}
-        <span class="block text-xs text-muted-foreground"
-          >Target ≈ {equivalent}. Leave the keg at this pressure and temperature
-          until carbonation equilibrates (typically a few days).</span
-        >
+        <span class="block text-xs text-muted-foreground">
+          Target ≈ {equivalent}. Leave the keg at this pressure and temperature
+          until carbonation equilibrates (typically a few days).
+        </span>
       </div>
     {:else}
       <p class="text-sm text-muted-foreground">

@@ -334,9 +334,9 @@
 
         <!-- Paste area -->
         <div class="flex flex-col gap-1.5">
-          <label for="import-paste" class="text-sm font-medium"
-            >Paste JSON</label
-          >
+          <label for="import-paste" class="text-sm font-medium">
+            Paste JSON
+          </label>
           <Textarea
             id="import-paste"
             bind:value={pasteValue}
