@@ -9,6 +9,13 @@ From the next release onward, this changelog is maintained automatically by
 [release-please](https://github.com/googleapis/release-please) from
 conventional-commit messages on `main`.
 
+## [1.13.3](https://github.com/cacack/waterforge/compare/v1.13.2...v1.13.3) (2026-12-25)
+
+
+### Bug Fixes
+
+* **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([dcfd7cb](https://github.com/cacack/waterforge/commit/dcfd7cb66451e2ff591c65e68f483edf7e0d2aaf))
+
 ## [1.13.2](https://github.com/cacack/waterforge/compare/v1.13.1...v1.13.2) (2026-12-20)
 
 
