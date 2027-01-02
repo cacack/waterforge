@@ -9,6 +9,18 @@ From the next release onward, this changelog is maintained automatically by
 [release-please](https://github.com/googleapis/release-please) from
 conventional-commit messages on `main`.
 
+## [1.13.3](https://github.com/cacack/waterforge/compare/v1.13.2...v1.13.3) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** bump @fontsource-variable/geist from 5.3.0 to 6.0.0 ([ec7fb45](https://github.com/cacack/waterforge/commit/ec7fb4510a8bb5ce2594f702a643701305c0227b))
+* **deps:** bump @lucide/svelte from 1.84.0 to 1.96.0 ([e0c4b1c](https://github.com/cacack/waterforge/commit/e0c4b1ce15a9e894e80aae9ba13b9c247f850b6e))
+* **deps:** bump minimatch from 11.0.5 to 11.0.31 ([99cd123](https://github.com/cacack/waterforge/commit/99cd123e23108cdf0dfddd14507b6972fc148ff3))
+* **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([dcfd7cb](https://github.com/cacack/waterforge/commit/dcfd7cb66451e2ff591c65e68f483edf7e0d2aaf))
+* **deps:** bump svelte from 5.59.1 to 5.63.0 ([b7711e1](https://github.com/cacack/waterforge/commit/b7711e192687c811eec6d1ade1c163aa81da8900))
+* **deps:** bump tw-animate-css from 1.4.0 to 1.5.0 ([823b58e](https://github.com/cacack/waterforge/commit/823b58eb91f737a551302a7bc9a268a7908ee044))
+
 ## [1.13.2](https://github.com/cacack/waterforge/compare/v1.13.1...v1.13.2) (2026-12-20)
 
 
